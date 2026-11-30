@@ -70,3 +70,32 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* food menu: multiple images in a content cell render as a card grid */
+.accordion .item-content.food-menu {
+    grid-template-columns: 1fr;
+}
+
+.accordion .food-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.accordion .food-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.accordion .food-card-image img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.accordion .food-card-text {
+    padding: 12px;
+}
