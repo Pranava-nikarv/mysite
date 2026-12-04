@@ -111,6 +111,7 @@ function decorateButtons(main) {
   main.querySelectorAll('p a[href]').forEach((a) => {
     a.title = a.title || a.textContent;
     const p = a.closest('p');
+    a.setAttribute('data-name',`test_aem:${a.textContent}`);
     const text = a.textContent.trim();
 
     // quick structural checks
@@ -125,7 +126,6 @@ function decorateButtons(main) {
     const strong = a.closest('strong');
     const em = a.closest('em');
     if (!strong && !em) return;
-
     p.className = 'button-wrapper';
     a.className = 'button';
     if (strong && em) { // high-impact call-to-action

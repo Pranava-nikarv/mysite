@@ -32,6 +32,8 @@ export default function decorate(block) {
     // toggle open/close on click
     title.addEventListener('click', () => {
       title.classList.toggle('open');
+      if(String(title.classList.value).includes('open'))
+        console.log('Test:',title.textContent,)
     });
   });
 }
